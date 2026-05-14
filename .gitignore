@@ -1,0 +1,143 @@
+# ==================== 编译输出 ====================
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.srec
+*.map
+*.lst
+*.lss
+*.sym
+*.d
+*.crf
+*.dep
+*.axf
+*.htm
+*.lnp
+*.sct
+*.tra
+*.fed
+*.iex
+*.uvoptx
+*.uvguix.*
+
+# ==================== IDE 文件 ====================
+
+# Keil MDK
+*.uvguix.*.bak
+*.uvoptx.bak
+*.uvgui.*
+Listings/
+Objects/
+RTE/
+*.scvd
+*.uvoptx
+*.uvguix.*
+
+# IAR EWARM
+settings/
+*.wsdt
+*.dep
+Debug/
+Release/
+*.xcl
+*.dni
+*.dbgdt
+*.csproj
+
+# STM32CubeIDE / Eclipse
+.cproject
+.project
+.settings/
+Debug/
+Release/
+*.launch
+*.cproject
+*.project
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PlatformIO
+.pio
+.pioenvs
+.piolibdeps
+platformio.ini.bak
+
+# CMake build
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# ==================== 仿真与调试 ====================
+*.vcd
+*.ghw
+*.gtkw
+*.wlf
+*.mpf
+*.mti
+*.wlf
+modelsim.ini
+transcript
+work/
+*.pb
+*.pd_
+*.sdb
+*.qpf
+*.qsf
+*.sof
+*.pof
+*.jdi
+
+# ==================== 文档构建 ====================
+docs/_build/
+docs/_static/
+docs/_templates/
+site/
+_book/
+
+# ==================== 操作系统 ====================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.tmp
+*.temp
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==================== 杂项 ====================
+*.log
+*.bak
+*.swp
+*.swo
+*~
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.local
+*.sqlite
+*.db
